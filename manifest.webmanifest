@@ -1,0 +1,9 @@
+{
+  "name": "WOOZEXGAME ENDURO",
+  "short_name": "WOOZEX",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#10150f",
+  "theme_color": "#10150f"
+}
